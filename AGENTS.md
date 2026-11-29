@@ -17,6 +17,7 @@ https://github.com/overcuriousity/overcuriousity-dev-manifest/tree/v2026.11.3/ma
 |---|---|---|---|
 | VIS-13 | Inter instead of Atkinson Hyperlegible Next. | Not aligned yet. | planned |
 | OPS-01 | Tags so far are SemVer (`v0.4.0`). | Switches at the next tag. | planned |
+| OPS-23 | No AIRGAP.md or THIRD-PARTY-LICENSES at the repo root (font licences ship in `app/src/main/assets/licenses/`). | Not written yet. | planned |
 
 ## Commands
 
